@@ -1688,15 +1688,18 @@
             `;
         }
     </script>
-    <!-- Botpress Chatbot para Español -->
-<script src="https://cdn.botpress.cloud/webchat/v2.2/inject.js"></script>
-<script>
-  window.botpressWebChat.init({
-    "botName": "Ainepocras Guía de Salud",
-    "botConversationDescription": "Asistente de salud muscular y sarcopenia",
-    "composerPlaceholder": "Escribe tu pregunta sobre sarcopenia...",
-    "defaultLanguage": "es"
-  });
-</script>
+ <!-- Move Botpress Chatbot to the Bottom Left -->
+<!-- Move Botpress Chatbot to the Bottom-Left -->
+<style>
+  .bpFabWrapper,
+  .bpFabContainer,
+  [class*="bpFab"] {
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+  }
+</style>
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/10/14/23/20261014234801-DHIBYIUY.js" defer></script>
 </body>
 </html>
